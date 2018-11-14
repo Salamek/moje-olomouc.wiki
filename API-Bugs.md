@@ -8,3 +8,4 @@ Just storage of bugs
 - [ ] I dont have valid apiKey for exports/place-categories
 - [ ] I dont have valid apiKey for exports/places
 - [ ] /api/export/important-messages is not implemented on API side
+- [ ] API Do not support nullables for string or int! BAD!
