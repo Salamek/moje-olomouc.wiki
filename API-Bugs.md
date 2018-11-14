@@ -6,4 +6,5 @@ Just storage of bugs
 - [ ] Len limits are missing at string parameters
 - [ ] I dont have valid apiKey for exports/article-categories
 - [ ] I dont have valid apiKey for exports/place-categories
+- [ ] I dont have valid apiKey for exports/places
 - [ ] /api/export/important-messages is not implemented on API side
