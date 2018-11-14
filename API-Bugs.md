@@ -5,3 +5,4 @@ Just storage of bugs
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] Len limits are missing at string parameters
 - [ ] I dont have valid apiKey for exports/article-categories
+- [ ] /api/export/important-messages is not implemented on API side
