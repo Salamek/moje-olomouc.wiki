@@ -2,7 +2,7 @@
 
 
 ## Global
-- [ ] It looks like this API supports multiple entities in one request ?
+- [ ] It looks like this API supports multiple entities in one request ? Needs to be tested (BC)
 - [ ] GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] Len limits are missing at string parameters
@@ -30,7 +30,7 @@
 ### Events
 - [ ] /api/import/event crashes when fee = null
 - [ ] /api/import/event crashes when facebookUrl = null
-- [ ] When call is not crashing ^ with incorrect data it returns isError = false:
+- [ ] When call is not crashing ^ with incorrect data it returns isError = false (BC):
 
 ```
 (
