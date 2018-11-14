@@ -2,7 +2,7 @@
 
 
 ## Global
-
+- [ ] It looks like this API supports multiple entities in one request ?
 - [ ] GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] Len limits are missing at string parameters
