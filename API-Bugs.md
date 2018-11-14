@@ -4,3 +4,4 @@ Just storage of bugs
 - [ ] GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] Len limits are missing at string parameters
+- [ ] I dont have valid apiKey for exports/article-categories
