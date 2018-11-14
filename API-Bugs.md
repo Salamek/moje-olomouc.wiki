@@ -10,3 +10,4 @@ Just storage of bugs
 - [ ] /api/export/important-messages is not implemented on API side
 - [ ] API Do not support nullables for string or int! BAD!
 - [ ] /api/import/event crashes when fee = null
+- [ ] /api/import/event crashes when facebookUrl = null
