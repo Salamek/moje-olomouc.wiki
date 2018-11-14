@@ -30,3 +30,43 @@
 ### Events
 - [ ] /api/import/event crashes when fee = null
 - [ ] /api/import/event crashes when facebookUrl = null
+- [ ] When call is not crashing ^ with incorrect data it returns isError = false:
+
+```
+(
+    [code] => 0
+    [message] => Import zpracován
+    [statusCode] => 200
+    [data] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [data] => stdClass Object
+                        (
+                            [errors] => Array
+                                (
+                                    [0] => stdClass Object
+                                        (
+                                            [code] => -25
+                                            [message] => Nesprávný čas začátku
+                                        )
+
+                                    [1] => stdClass Object
+                                        (
+                                            [code] => -17
+                                            [message] => Nesprávná zeměpisná šířka
+                                        )
+
+                                )
+
+                        )
+
+                    [code] => -1
+                    [message] => Validace událostí neúspěšná
+                )
+
+        )
+
+    [isError] => 
+)
+```
