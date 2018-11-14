@@ -2,6 +2,7 @@
 
 
 ## Global
+- [ ] Documentation says "Čas začátku události. Ve formátu ISO-8601" but "2018-12-07T21:00:00" or 2018-12-08T04:00:00+0000 is not supported see: https://www.w3.org/TR/NOTE-datetime
 - [ ] It looks like this API supports multiple entities in one request ? Needs to be tested (BC)
 - [ ] GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
