@@ -71,3 +71,61 @@
     [isError] => 
 )
 ```
+- [ ] api/import/events wont accept my GPS cords:
+Request:
+```
+[event] => Array
+        (
+            [title] => TEsting event
+            [description] => This is a test
+            [startAt] => 2018-12-07 21:00:00
+            [endAt] => 2018-12-08 04:00:00
+            [placeDesc] => Nekde
+            [placeLat] => 49.5805120
+            [placeLon] => 17.2428468
+            [categoryIdsArr] => Array
+                (
+                    [0] => 6
+                )
+
+            [images] => Array
+                (
+                )
+
+        )
+
+```
+
+Response:
+```
+[code] => 0
+    [message] => Import zpracován
+    [statusCode] => 200
+    [data] => Array
+        (
+            [0] => stdClass Object
+                (
+                    [data] => stdClass Object
+                        (
+                            [errors] => Array
+                                (
+                                    [0] => stdClass Object
+                                        (
+                                            [code] => -17
+                                            [message] => Nesprávná zeměpisná šířka
+                                        )
+
+                                )
+
+                        )
+
+                    [code] => -1
+                    [message] => Validace událostí neúspěšná
+                )
+
+        )
+
+    [isError] => 
+)
+
+```
