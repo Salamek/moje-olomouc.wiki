@@ -2,33 +2,33 @@
 
 
 ## Global
-- [ ] Documentation says "Čas začátku události. Ve formátu ISO-8601" but "2018-12-07T21:00:00" or 2018-12-08T04:00:00+0000 is not supported see: https://www.w3.org/TR/NOTE-datetime
-- [ ] DOC GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
-- [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
-- [ ] DOC Len limits are missing at string parameters
+- [ ] **BUG/DOC** Documentation says "Čas začátku události. Ve formátu ISO-8601" but "2018-12-07T21:00:00" or 2018-12-08T04:00:00+0000 is not supported see: https://www.w3.org/TR/NOTE-datetime
+- [ ] **DOC** GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
+- [ ] **BUG** GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
+- [ ] **DOC** Len limits are missing at string parameters
 ## Export
 
 ### Articles
-- [ ] `https://www.olomouc.app/api/export/articles` is not working
+- [ ] **NIY?** `https://www.olomouc.app/api/export/articles` is not working
 
 ### Article Categories
-- [ ] I dont have valid apiKey for exports/article-categories
+- [ ] **X** I dont have valid apiKey for exports/article-categories
 
 ### Place Categories
-- [ ] I dont have valid apiKey for exports/place-categories
+- [ ] **X** I dont have valid apiKey for exports/place-categories
 
 ### Places
-- [ ] I dont have valid apiKey for exports/places
+- [ ] **X** I dont have valid apiKey for exports/places
 
 ### Important messages
-- [ ] /api/export/important-messages is not implemented on API side
+- [ ] **NIY?** /api/export/important-messages is not implemented on API side
 
 ## Import
 
 ### Events
-- [ ] /api/import/event crashes when fee = null
-- [ ] /api/import/event crashes when facebookUrl = null
-- [ ] /api/import/events wont accept my GPS cords:
+- [ ] **BUG** /api/import/event crashes when fee = null
+- [ ] **BUG** /api/import/event crashes when facebookUrl = null
+- [ ] **BUG** /api/import/events wont accept my GPS cords:
 Request:
 ```
 [event] => Array
