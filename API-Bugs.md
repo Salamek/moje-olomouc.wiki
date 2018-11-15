@@ -6,8 +6,6 @@
 - [ ] GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] Len limits are missing at string parameters
-- [x] API Do not support nullables for primitives!, Well we must just ignore that variable from payload when is null... personally i rather use null...
-
 ## Export
 
 ### Articles
