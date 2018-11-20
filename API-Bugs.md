@@ -7,6 +7,7 @@
 - [ ] **BUG** GPS returned (49.59) from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
 - [ ] **BUG** GPS returned (49.594) from api/export/places ID: 19 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
 - [ ] **DOC** Len limits are missing at string parameters
+- [ ] **UX** New Unauthorized events/places/etc. should be deleted ASAP without any Authorization
 ## Export
 
 ### Important messages
@@ -17,4 +18,3 @@
 ### Events
 - [ ] **BUG** /api/import/event crashes when fee = null
 - [ ] **BUG** /api/import/event crashes when facebookUrl = null
-- [ ] **UX** New Unauthorized events should be deleted ASAP without any Authorization
