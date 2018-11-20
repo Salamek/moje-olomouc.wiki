@@ -7,9 +7,6 @@
 - [ ] **DOC** Len limits are missing at string parameters
 ## Export
 
-### Place Categories
-- [ ] **X** I dont have valid apiKey for exports/place-categories
-
 ### Places
 - [ ] **X** I dont have valid apiKey for exports/places
 
