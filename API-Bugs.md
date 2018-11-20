@@ -7,9 +7,6 @@
 - [ ] **DOC** Len limits are missing at string parameters
 ## Export
 
-### Articles
-- [ ] **NIY?** `https://www.olomouc.app/api/export/articles` is not working
-
 ### Article Categories
 - [ ] **X** I dont have valid apiKey for exports/article-categories
 
