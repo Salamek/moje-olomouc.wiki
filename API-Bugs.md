@@ -2,7 +2,7 @@
 
 
 ## Global
-- [ ] **INCONSISTENCY** api/export/events accepts YYYY-MM-DDTHH:mm:ss, that is ISO8601, but data returned by GET API uses YYYY-MM-DD HH:mm:ss
+- [ ] **INCONSISTENCY** api/export/events accepts YYYY-MM-DDTHH:mm:ss, that is ISO8601, but data returned by it uses YYYY-MM-DD HH:mm:ss
 - [ ] **INCONSISTENCY** api/export/events use string for GPS lon/lat variables, but import API uses float!
 - [ ] **BUG** GPS returned (49.59) from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
 - [ ] **BUG** GPS returned (49.594) from api/export/places ID: 19 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
