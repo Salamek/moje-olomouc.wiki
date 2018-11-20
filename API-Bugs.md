@@ -16,4 +16,4 @@
 ### Events
 - [ ] **BUG** /api/import/event crashes when fee = null
 - [ ] **BUG** /api/import/event crashes when facebookUrl = null
-- [ ] **UX** New Unauthorized events should be deleted without any Authorization
+- [ ] **UX** New Unauthorized events should be deleted ASAP without any Authorization
