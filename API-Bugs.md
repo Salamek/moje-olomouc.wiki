@@ -3,7 +3,6 @@
 
 ## Global
 - [ ] **INCONSISTENCY** GET API uses and accepts only YYYY-MM-DDTHH:mm:ss, That is ISO8601, but data returned by GET API uses YYYY-MM-DD HH:mm:ss
-- [ ] **DOC** GPS validation regexp is invalid `/^\d{2}\.\d{3+}$/`
 - [ ] **BUG** GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{3,}$/`
 - [ ] **DOC** Len limits are missing at string parameters
 ## Export
