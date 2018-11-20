@@ -4,7 +4,8 @@
 ## Global
 - [ ] **INCONSISTENCY** GET API uses and accepts YYYY-MM-DDTHH:mm:ss, that is ISO8601, but data returned by GET API uses YYYY-MM-DD HH:mm:ss
 - [ ] **INCONSISTENCY** export API events use string for GPS, but import API uses float!
-- [ ] **BUG** GPS returned from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
+- [ ] **BUG** GPS returned (49.59) from api/export/events ID: 347 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
+- [ ] **BUG** GPS returned (49.594) from api/export/places ID: 19 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
 - [ ] **DOC** Len limits are missing at string parameters
 ## Export
 
