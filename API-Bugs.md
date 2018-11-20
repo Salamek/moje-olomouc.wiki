@@ -8,9 +8,6 @@
 - [ ] **DOC** Len limits are missing at string parameters
 ## Export
 
-### Places
-- [ ] **X** I dont have valid apiKey for exports/places
-
 ### Important messages
 - [ ] **NIY?** /api/export/important-messages is not implemented on API side
 
