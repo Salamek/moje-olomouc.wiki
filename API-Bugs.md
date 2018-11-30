@@ -19,4 +19,4 @@
 ### Events
 - [ ] **BUG** /api/import/event crashes when fee = null
 - [ ] **BUG** /api/import/event crashes when facebookUrl = null
-- [ ] **BUG** /api/import/event crashes on multiple images added, but event is still created :smile: 
+- [ ] **BUG** /api/import/event crashes on multiple images added, but event is still created :smile: only single image is working
