@@ -8,6 +8,7 @@
 - [ ] **BUG** GPS returned (49.594) from api/export/places ID: 19 is not matching correct regex `/^-?\d{2}\.\d{4,}$/`
 - [ ] **DOC** Len limits are missing at string parameters
 - [ ] **UX** New Unauthorized events/places/etc. should be deleted ASAP without any Authorization
+- [ ] **LOL** Looks like API is NOT using trasactions!!! :smile: I was able to create half broken events (API response was ERROR)
 ## Export
 
 ### Important messages
@@ -18,3 +19,4 @@
 ### Events
 - [ ] **BUG** /api/import/event crashes when fee = null
 - [ ] **BUG** /api/import/event crashes when facebookUrl = null
+- [ ] **BUG** /api/import/event crashes on multiple images added, but event is still created :smile: 
